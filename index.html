@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | Gestión Social y Desarrollo Territorial</title>
+  <meta name="description" content="Nueva carrera de Gestión Social y Desarrollo Territorial de la Facultad de Ciencias Sociales. Conoce qué aprenderás, la duración y las modalidades.">
+  <meta name="author" content="Juan Carlos Granda Ramos">
+  <meta name="theme-color" content="#6802c1">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <!-- Bootstrap 5.3 (copia local, para que funcione sin conexión) -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- Cabecera: navbar de Bootstrap, se pliega en celular -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-md navbar-dark" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="img/favicon.svg" alt="" width="32" height="32">
+          <span>Facultad de Ciencias Sociales</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="programa.html">Plan de estudios</a></li>
+            <li class="nav-item"><a class="nav-link" href="admision.html">Admisión</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <!-- Portada: mensaje principal y carrusel de Bootstrap -->
+    <section class="hero" aria-labelledby="titulo-portada">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+          <div class="col-12 col-lg-6">
+            <p class="hero__kicker">Nueva carrera, admisión 2027</p>
+            <h1 id="titulo-portada">Gestión Social y Desarrollo Territorial</h1>
+            <p class="hero__lead">Aprende a entender los problemas de una comunidad y a diseñar, con su gente, proyectos que los resuelvan.</p>
+            <div class="d-grid gap-2 d-sm-flex">
+              <a class="btn btn-accent btn-lg" href="admision.html#solicitud">Solicitar información</a>
+              <a class="btn btn-outline-light btn-lg" href="programa.html">Ver el plan de estudios</a>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <!-- No avanza solo: el usuario decide cuándo cambiar de imagen -->
+            <div id="carrusel" class="carousel slide" role="region" aria-roledescription="carrusel" aria-label="Imágenes de la carrera">
+              <div class="carousel-inner">
+                <div class="carousel-item active" role="group" aria-roledescription="diapositiva" aria-label="1 de 3">
+                  <img src="img/campo.webp" class="d-block w-100" width="1280" height="800"
+                       alt="Mujer andina con vestimenta tradicional de colores, sonriendo, en una comunidad de Cusco.">
+                  <p class="carousel-text">Trabajo de campo en comunidades de la sierra y la selva central.</p>
+                </div>
+                <div class="carousel-item" role="group" aria-roledescription="diapositiva" aria-label="2 de 3">
+                  <img src="img/taller.webp" class="d-block w-100" width="1280" height="800"
+                       alt="Participantes de un taller sentados en fila toman apuntes en sus cuadernos.">
+                  <p class="carousel-text">Talleres participativos con vecinos, autoridades y organizaciones.</p>
+                </div>
+                <div class="carousel-item" role="group" aria-roledescription="diapositiva" aria-label="3 de 3">
+                  <img src="img/datos-equipo.webp" class="d-block w-100" width="1280" height="800"
+                       alt="Cuatro personas revisan gráficos impresos sobre una mesa de trabajo.">
+                  <p class="carousel-text">Análisis de datos sociales para tomar decisiones con evidencia.</p>
+                </div>
+              </div>
+              <div class="carousel-controls">
+                <button class="btn btn-outline-light" type="button" data-bs-target="#carrusel" data-bs-slide="prev">
+                  <span aria-hidden="true">&lsaquo;</span> Anterior
+                </button>
+                <p class="carousel-status" id="carrusel-estado" aria-live="polite">Imagen 1 de 3</p>
+                <button class="btn btn-outline-light" type="button" data-bs-target="#carrusel" data-bs-slide="next">
+                  Siguiente <span aria-hidden="true">&rsaquo;</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tarjetas de Bootstrap: 1 columna en celular, 3 en escritorio -->
+    <section class="section" aria-labelledby="titulo-aprender">
+      <div class="container">
+        <h2 id="titulo-aprender">Lo que vas a aprender a hacer</h2>
+        <p class="section__intro">La carrera combina ciencias sociales, gestión de proyectos y análisis de datos.</p>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <article class="card card--link h-100">
+              <img src="img/territorio.svg" class="card-img-top" width="640" height="400" loading="lazy"
+                   alt="Ilustración de un mapa con varios pueblos unidos por caminos entre montañas.">
+              <div class="card-body">
+                <h3 class="card-title">Investigar el territorio</h3>
+                <p class="card-meta"><span class="badge badge-anio">Años 1 y 2</span></p>
+                <p class="card-text">Levantar información con encuestas, entrevistas y mapas para entender cómo vive una comunidad.</p>
+              </div>
+              <div class="card-footer">
+                <a class="link-arrow stretched-link" href="programa.html#titulo-malla">Cursos de investigación <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card card--link h-100">
+              <img src="img/datos.svg" class="card-img-top" width="640" height="400" loading="lazy"
+                   alt="Ilustración de un cuaderno de campo junto a un gráfico de barras.">
+              <div class="card-body">
+                <h3 class="card-title">Diseñar proyectos sociales</h3>
+                <p class="card-meta"><span class="badge badge-anio">Años 3 y 4</span></p>
+                <p class="card-text">Formular proyectos con objetivos, presupuesto e indicadores, y gestionarlos de inicio a fin.</p>
+              </div>
+              <div class="card-footer">
+                <a class="link-arrow stretched-link" href="programa.html#titulo-malla">Cursos de proyectos <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card card--link h-100">
+              <img src="img/comunidad.svg" class="card-img-top" width="640" height="400" loading="lazy"
+                   alt="Ilustración de un grupo de personas sentadas en círculo durante una asamblea.">
+              <div class="card-body">
+                <h3 class="card-title">Facilitar acuerdos</h3>
+                <p class="card-meta"><span class="badge badge-anio">Año 4</span></p>
+                <p class="card-text">Mediar entre vecinos, empresas y Estado para prevenir conflictos y llegar a acuerdos que se cumplan.</p>
+              </div>
+              <div class="card-footer">
+                <a class="link-arrow stretched-link" href="programa.html#titulo-malla">Cursos de negociación <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="titulo-datos">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-12 col-lg-5">
+            <h2 id="titulo-datos">La carrera en breve</h2>
+            <p>Está pensada para quienes quieren trabajar con personas y no solo estudiarlas. Desde el tercer ciclo llevas cursos con trabajo de campo.</p>
+            <a class="link-arrow" href="programa.html">Revisa los cursos ciclo por ciclo <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="col-12 col-lg-7">
+            <dl class="facts">
+              <div><dt>Duración</dt><dd>10 ciclos (5 años)</dd></div>
+              <div><dt>Grado</dt><dd>Bachiller en Ciencias Sociales</dd></div>
+              <div><dt>Modalidades</dt><dd>Presencial, semipresencial y a distancia</dd></div>
+              <div><dt>Inicio de clases</dt><dd>Marzo de 2027</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="titulo-cta">
+      <div class="container">
+        <h2 id="titulo-cta">La admisión 2027 ya está abierta</h2>
+        <p>Déjanos tus datos y un asesor te explicará las modalidades y las fechas del examen.</p>
+        <a class="btn btn-primary btn-lg" href="admision.html">Conocer el proceso de admisión</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-12 col-md-6">
+          <p class="site-footer__title">Facultad de Ciencias Sociales</p>
+          <p>Universidad Continental. Carrera de Gestión Social y Desarrollo Territorial.</p>
+          <p class="site-footer__note">Proyecto académico del curso Diseño Web. Este sitio no es oficial y su contenido es referencial.</p>
+        </div>
+        <div class="col-12 col-sm-6 col-md-3">
+          <p class="site-footer__title" id="pie-paginas">Páginas</p>
+          <ul class="list-unstyled" aria-labelledby="pie-paginas">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="programa.html">Plan de estudios</a></li>
+            <li><a href="admision.html">Admisión</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-sm-6 col-md-3">
+          <p class="site-footer__title">Contacto</p>
+          <address>
+            <a href="mailto:sociales@ejemplo.edu.pe">sociales@ejemplo.edu.pe</a><br>
+            Lunes a viernes, de 9:00 a 18:00
+          </address>
+        </div>
+      </div>
+      <p class="site-footer__copy">Elaborado por Juan Carlos Granda Ramos, 2026.</p>
+    </div>
+  </footer>
+</body>
+</html>

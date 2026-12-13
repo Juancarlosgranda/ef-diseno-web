@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+  <path d="M0 120V70L120 40L230 78L380 22L520 72L640 48L780 88L930 30L1070 76L1200 44L1330 80L1440 52V120Z" fill="#4b008c"/>
+  <path d="M0 120V100C180 78 300 112 480 96S800 74 960 98S1260 112 1440 90V120Z" fill="#fff"/>
+</svg>
